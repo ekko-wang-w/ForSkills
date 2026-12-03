@@ -1,0 +1,3 @@
+interface:
+  display_name: "ForComment"
+  short_description: "根据产品资料或视频写正面评论、竞品演习评论和讨论帖，支持中文获批后转英文"
